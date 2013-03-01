@@ -1,4 +1,12 @@
-# Ideas
+# BNFC 2.5 "book release"
+
+- github
+- cabal, hackage
+- web page
+- binaries (linux, mac, windows)
+- bug fixes
+
+# Ideas for future development
 
 - CNF (jpb)
 - Backend clean up
