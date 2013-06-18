@@ -23,3 +23,4 @@ The possible flags are:
 - `c-tests`
 - `cpp-tests`
 - `latex-tests`
+- `ocaml-tests`
