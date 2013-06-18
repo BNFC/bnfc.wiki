@@ -12,9 +12,9 @@ There is an script in the bnf source directory, `runtests.sh` which does it for 
 
 ## Skipping system tests
 
-Since we don't expect all bnfc contributors to have installed a compiler for every backend, there is a mechanism, based on cabal flags, that allows you to skipped some of the system tests based on the target language. For instance, if you don't have a JDK nor the ocaml environment you can use the following command:
+Since we don't expect all bnfc contributors to have installed a compiler for every backend, there is a mechanism, based on cabal flags, that allows you to skipped some of the system tests based on the target language. For instance, if you don't have a JDK nor LaTeX you can use the following command:
 ```shell
-cabal configure --enable-tests -f-java-tests -f-ocaml-tests && cabal build && cabal test
+cabal configure --enable-tests -f-java-tests -f-latex-tests && cabal build && cabal test
 ```
 
 The possible flags are:
@@ -23,4 +23,3 @@ The possible flags are:
 - `c-tests`
 - `cpp-tests`
 - `latex-tests`
-- `ocaml-tests`
