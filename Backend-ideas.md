@@ -14,3 +14,7 @@ We could replace those backend by a [pandoc](http://johnmacfarlane.net/pandoc/) 
 * it can generate more formats
 * [pandoc-types](http://hackage.haskell.org/package/pandoc-types-1.10) provide a nice API to create documents programatically
 * we don't have to maintain a latex backend and a plain text backend separately
+
+### Javascript
+
+Jison is a port of flex/yacc in javascript so it might not be so hard to derive a javascript backend from the C one
