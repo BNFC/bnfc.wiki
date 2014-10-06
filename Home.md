@@ -4,3 +4,4 @@ Welcome to the bnfc wiki!
 
 # Developement
 - [[Running tests]]
+- [[Backend ideas]]
