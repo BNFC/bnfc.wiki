@@ -1,0 +1,16 @@
+Ideas for new backends
+
+### Python
+
+It doesn't seem that there is a canonical tool such as lex/yacc in python. A list of parsing tools for is available on the python wiki: https://wiki.python.org/moin/LanguageParsing
+
+### Scala
+
+See https://github.com/BNFC/bnfc/issues/76
+
+### Pandoc
+
+We could replace those backend by a [pandoc](http://johnmacfarlane.net/pandoc/) backend. This has a few advantages:
+* it can generate more formats
+* [pandoc-types](http://hackage.haskell.org/package/pandoc-types-1.10) provide a nice API to create documents programatically
+* we don't have to maintain a latex backend and a plain text backend separately
