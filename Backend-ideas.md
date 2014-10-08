@@ -18,3 +18,7 @@ We could replace those backend by a [pandoc](http://johnmacfarlane.net/pandoc/) 
 ### Javascript
 
 Jison is a port of flex/yacc in javascript so it might not be so hard to derive a javascript backend from the C one
+
+### [EBNF](https://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_Form)
+
+An standard BNF notation (could be used as backend and frontend)
