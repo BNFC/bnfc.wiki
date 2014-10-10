@@ -22,3 +22,7 @@ Jison is a port of flex/yacc in javascript so it might not be so hard to derive 
 ### [EBNF](https://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_Form)
 
 An standard BNF notation (could be used as backend and frontend)
+
+### BNF notation
+
+As in http://bnfc.readthedocs.org/en/latest/lbnf.html#the-syntactic-structure-of-bnf
