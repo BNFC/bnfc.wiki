@@ -26,3 +26,7 @@ An standard BNF notation (could be used as backend and frontend)
 ### BNF notation
 
 As in http://bnfc.readthedocs.org/en/latest/lbnf.html#the-syntactic-structure-of-bnf
+
+### Go
+
+Go comes with a port of [yacc](https://golang.org/cmd/yacc/) which should make adding this fairly easy. There is no flex/lex equivalent though.
