@@ -30,3 +30,9 @@ As in http://bnfc.readthedocs.org/en/latest/lbnf.html#the-syntactic-structure-of
 ### Go
 
 Go comes with a port of [yacc](https://golang.org/cmd/yacc/) which should make adding this fairly easy. There is no flex/lex equivalent though.
+
+### [Lemon](http://www.hwaci.com/sw/lemon/)
+
+The Lemon program is an LALR(1) parser generator. It takes a context free grammar and converts it into a subroutine that will parse a file using that grammar.
+
+[Wikipedia](https://en.wikipedia.org/wiki/Lemon_Parser_Generator)
