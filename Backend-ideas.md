@@ -21,6 +21,8 @@ Jison is a port of flex/yacc in javascript so it might not be so hard to derive 
 
 An other option might be [pegjs](http://pegjs.org/documentation)
 
+Or [Canopy](http://canopy.jcoglan.com/), which can also generate python, java and ruby frontends.
+
 ### [EBNF](https://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_Form)
 
 An standard BNF notation (could be used as backend and frontend)
