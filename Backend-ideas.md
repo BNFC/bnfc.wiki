@@ -17,11 +17,9 @@ We could replace those backend by a [pandoc](http://johnmacfarlane.net/pandoc/) 
 
 ### Javascript
 
-Jison is a port of flex/yacc in javascript so it might not be so hard to derive a javascript backend from the C one
-
-An other option might be [pegjs](http://pegjs.org/documentation)
-
-Or [Canopy](http://canopy.jcoglan.com/), which can also generate python, java and ruby frontends.
+* Jison is a port of flex/yacc in javascript so it might not be so hard to derive a javascript backend from the C one
+* [pegjs](http://pegjs.org/documentation)
+* [Canopy](http://canopy.jcoglan.com/), which can also generate python, java and ruby frontends.
 
 ### [EBNF](https://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_Form)
 
