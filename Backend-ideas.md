@@ -25,7 +25,7 @@ Or [Canopy](http://canopy.jcoglan.com/), which can also generate python, java an
 
 ### [EBNF](https://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_Form)
 
-An standard BNF notation (could be used as backend and frontend)
+A standard BNF notation (could be used as backend and frontend)
 
 ### BNF notation
 
