@@ -8,6 +8,10 @@ It doesn't seem that there is a canonical tool such as lex/yacc in python. A lis
 
 See https://github.com/BNFC/bnfc/issues/76
 
+### Rust
+
+### K-framework
+
 ### Pandoc
 
 We could replace those backend by a [pandoc](http://johnmacfarlane.net/pandoc/) backend. This has a few advantages:
