@@ -1,14 +1,16 @@
-Ideas for new backends
+## Ideas for new backends
 
 ### Python
 
-It doesn't seem that there is a canonical tool such as lex/yacc in python. A list of parsing tools for is available on the python wiki: https://wiki.python.org/moin/LanguageParsing
+It doesn't seem that there is a canonical tool such as lex/yacc in python. A [list of parsing tools](https://wiki.python.org/moin/LanguageParsing) is available on the python wiki.
 
 ### Scala
 
-See https://github.com/BNFC/bnfc/issues/76
+[Issue](https://github.com/BNFC/bnfc/issues/76)
 
 ### Rust
+
+[Issue](https://github.com/BNFC/bnfc/issues/193)
 
 ### K-framework
 
@@ -25,13 +27,11 @@ We could replace those backend by a [pandoc](http://johnmacfarlane.net/pandoc/) 
 * [pegjs](http://pegjs.org/documentation)
 * [Canopy](http://canopy.jcoglan.com/), which can also generate python, java and ruby frontends.
 
-### [EBNF](https://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_Form)
+### BNF variants
 
-A standard BNF notation (could be used as backend and frontend)
-
-### BNF notation
-
-As in http://bnfc.readthedocs.org/en/latest/lbnf.html#the-syntactic-structure-of-bnf
+* [BNF notation](http://bnfc.readthedocs.org/en/latest/lbnf.html#the-syntactic-structure-of-bnf)
+* [EBNF](https://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_Form)
+* ABNF
 
 ### Go
 
@@ -39,6 +39,10 @@ Go comes with a port of [yacc](https://golang.org/cmd/yacc/) which should make a
 
 ### [Lemon](http://www.hwaci.com/sw/lemon/)
 
-The Lemon program is an LALR(1) parser generator. It takes a context free grammar and converts it into a subroutine that will parse a file using that grammar.
+The Lemon program is an LALR(1) parser generator. It takes a context free grammar and converts it into a subroutine that will parse a file using that grammar. [Wikipedia](https://en.wikipedia.org/wiki/Lemon_Parser_Generator)
 
-[Wikipedia](https://en.wikipedia.org/wiki/Lemon_Parser_Generator)
+### [Tree-sitter](https://tree-sitter.github.io/tree-sitter/)
+
+The Tree-sitter project generates a C library for incremental parsing that has bindings in Rust, JavaScript via Wasm, Node.js, Python, Ruby and Haskell.
+
+Use case: Implementing IDE plugins and other build tools that watch files and react incrementally to changes.
